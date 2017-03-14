@@ -15,5 +15,6 @@ The key point that will make IOE the top crypto currency next to Bitcoin is the 
 https://chainz.cryptoid.info/ioe/
 ## EXCHANGES ##
 https://www.coinexchange.io/market/IOE/BTC
+
 [SOCIAL](https://www.facebook.com/IOEcoin/)
 
