@@ -11,11 +11,10 @@ Startup is a beginning stage of a company which is more focused towards problem-
 
 The key point that will make IOE the top crypto currency next to Bitcoin is the market with Internet of things devices.
 
-
 # Blockchain Explorer#
 https://chainz.cryptoid.info/ioe/
 ## EXCHANGES ##
 https://www.coinexchange.io/market/IOE/BTC
-###SOCIAL###
+##SOCIAL##
 https://www.facebook.com/IOEcoin/
 
